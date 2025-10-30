@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\study\\c#\\do an lthdt\\do an lthdt\\quanlybanhngot (1)\\quanlybanhngot\\qlbn.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|solutionrelative:qlbn.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\study\\c#\\do an lthdt\\do an lthdt\\quanlybanhngot (1)\\quanlybanhngot\\qlbn.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|solutionrelative:qlbn.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\study\\c#\\do an lthdt\\do an lthdt\\quanlybanhngot (1)\\quanlybanhngot\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|solutionrelative:program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QLBN.png",
+              "DocumentMoniker": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QLBN.png",
+              "RelativeDocumentMoniker": "QLBN.png",
+              "ToolTip": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QLBN.png",
+              "RelativeToolTip": "QLBN.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-10-30T18:44:19.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "RelativeDocumentMoniker": "Program\\Program.cs",
+              "ToolTip": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "RelativeToolTip": "Program\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:36:17.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QLBN.cd",
+              "DocumentMoniker": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QLBN.cd",
+              "RelativeDocumentMoniker": "QLBN.cd",
+              "ToolTip": "C:\\Study\\C#\\Do an lthdt\\Do an lthdt\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QLBN.cd",
+              "RelativeToolTip": "QLBN.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-10-30T18:35:55.012Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Do an lthdt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\quanlybanhngot.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\bll\\khachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dal\\banhdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\bll\\banhbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\gui\\hienthigui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\gui\\manhinhchinhgui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dal\\khachhangdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\gui\\nhapgui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\khachhangdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\itrogiadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\banhngotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\banhkemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\banhhandmadedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97418592-F75D-84C8-DA14-D346FA245103}|QuanLyBanhNgot.csproj|c:\\users\\phatg\\downloads\\quanlybanhngot (1)\\quanlybanhngot\\dto\\banhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManHinhChinhGUI.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\ManHinhChinhGUI.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\ManHinhChinhGUI.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\ManHinhChinhGUI.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\ManHinhChinhGUI.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAACABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:46:10.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NhapGUI.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\NhapGUI.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\NhapGUI.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\NhapGUI.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\NhapGUI.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAQwKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:46:07.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HienThiGUI.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\HienThiGUI.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\HienThiGUI.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\HienThiGUI.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\GUI\\HienThiGUI.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwEsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:46:02.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KhachHangBLL.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\KhachHangBLL.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\KhachHangBLL.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\KhachHangBLL.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\KhachHangBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:56.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITroGiaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\ITroGiaDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\ITroGiaDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\ITroGiaDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\ITroGiaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:38.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "KhachHangDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\KhachHangDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\KhachHangDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\KhachHangDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\KhachHangDTO.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:38.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BanhNgotDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhNgotDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhNgotDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhNgotDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhNgotDTO.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAUwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:32.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KhachHangDAL.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\KhachHangDAL.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\KhachHangDAL.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\KhachHangDAL.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\KhachHangDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:44:40.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BanhBLL.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\BanhBLL.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\BanhBLL.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\BanhBLL.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\BLL\\BanhBLL.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAA4wG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:42:37.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\Program\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:36:22.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuanLyBanhNgot.xml",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QuanLyBanhNgot.xml",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QuanLyBanhNgot.xml",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QuanLyBanhNgot.xml",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\QuanLyBanhNgot.xml",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAIwIoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-29T10:41:06.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BanhDAL.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\BanhDAL.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\BanhDAL.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\BanhDAL.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DAL\\BanhDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:37:01.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BanhKemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhKemDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhKemDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhKemDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhKemDTO.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:32.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BanhHandmadeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhHandmadeDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhHandmadeDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhHandmadeDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhHandmadeDTO.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAUwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:45:29.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BanhDTO.cs",
+              "DocumentMoniker": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhDTO.cs",
+              "RelativeDocumentMoniker": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhDTO.cs",
+              "ToolTip": "C:\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhDTO.cs",
+              "RelativeToolTip": "..\\Users\\phatg\\Downloads\\QuanLyBanhNgot (1)\\QuanLyBanhNgot\\DTO\\BanhDTO.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAUwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:44:40.634Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
